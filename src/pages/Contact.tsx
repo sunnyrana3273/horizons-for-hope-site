@@ -62,9 +62,9 @@ const Contact = () => {
             </CardHeader>
             <CardContent>
               <div className="flex items-center gap-2">
-                <p className="text-muted-foreground">horizonsforhope@gmail.com</p>
+                <p className="text-muted-foreground">horizonsforhopecontact@gmail.com</p>
                 <button
-                  onClick={() => copyToClipboard("horizonsforhope@gmail.com")}
+                  onClick={() => copyToClipboard("horizonsforhopecontact@gmail.com")}
                   className="p-1 hover:bg-muted rounded transition-colors"
                   title="Copy email"
                 >
@@ -314,7 +314,7 @@ const Contact = () => {
             <CardContent className="text-center">
               <div className="flex items-center justify-center gap-2 text-muted-foreground mb-4">
                 <Mail className="h-5 w-5" />
-                <span className="text-base">lillian13577@gmail.com</span>
+                <span className="text-base">horizonsforhopecontact@gmail.com</span>
               </div>
               <div className="text-sm text-muted-foreground">
                 <p>Lillian supports outreach and connection-building, helping students and families feel welcomed and informed.</p>
